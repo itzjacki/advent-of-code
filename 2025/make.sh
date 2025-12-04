@@ -29,4 +29,4 @@ if [[ "$response" =~ ^([nN])$ ]]; then
     exit 0
 fi
 
-code . -g "/Users/jakobkielland/Documents/Code/hobby/advent-of-code/2025/$daynumber/${daynumber}a.py"
+code . -g "$HOME/code/hobby/advent-of-code/2025/$daynumber/${daynumber}a.py"
